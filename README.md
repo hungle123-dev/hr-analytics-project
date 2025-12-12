@@ -381,7 +381,7 @@ Implement K-fold Cross-Validation từ đầu bằng NumPy:
 
 1. **Clone repository** (nếu có):
 ```bash
-git clone <repository-url>
+git clone https://github.com/hungle123-dev/hr-analytics-project.git
 cd hr-analytics-project
 ```
 
